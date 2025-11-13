@@ -1,0 +1,30 @@
+# Build artifacts
+/bin/
+/out/
+
+# IDE metadata
+/.idea/
+/.settings/
+/.project
+/.classpath
+
+# OS files
+Thumbs.db
+*.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Maven/Gradle wrapper cache (if added later)
+/.mvn/
+/.gradle/
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
+
+# Local environment
+*.iml
+
+
